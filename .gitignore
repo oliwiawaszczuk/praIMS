@@ -1,0 +1,4 @@
+backend/.venv/
+.idea/
+frontend/.next/
+frontend/node_modules/

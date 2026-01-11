@@ -1,0 +1,1 @@
+IMZML_PATH = "/Users/praoliwia/Desktop/Study/AI_MED/ISM/sisyphus-ims-analysis/source/FMP10_Rat_brain_breg_084.imzML"
